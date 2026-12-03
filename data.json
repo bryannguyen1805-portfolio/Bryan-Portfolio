@@ -408,6 +408,66 @@
     ],
     "projects": [
       {
+        "tag": "FinTech Intelligence & AI Media Pipeline",
+        "title": "Bnews FinTech Intelligence — Automated 40-Event Daily Research & TikTok Pipeline",
+        "description": "Standalone macro & digital-payment intelligence platform delivering 40 evidence-verified events daily at 10:00 AM, paired with Institutional V4.0 newsletters and automated 9:16 TikTok Deep-Dive videos.",
+        "url": "https://bnews.bryanportfolio.io.vn/",
+        "kpis": [
+          "40 Verified Events/Day",
+          "SHA-256 Evidence Store",
+          "Automated 9:16 Video"
+        ],
+        "challenge": "Tracking daily Vietnamese macro, FX/interest-rate shifts, and digital payment regulations across dozens of sources manually is time-consuming and prone to unverified summaries.",
+        "solution": "Engineered an automated daily pipeline with SHA-256 raw evidence archiving, 4-to-6 layer structured financial commentary, HTML newsletter generation, and a Swift/Edge-TTS 9:16 video production workflow.",
+        "impact": "Publishes consistent daily editions at bnews.bryanportfolio.io.vn with 100% 0–24h freshness, supporting B2B payment-radar insights and multi-channel executive distribution.",
+        "stack": [
+          "Python Pipeline",
+          "SHA-256 Evidence Store",
+          "Institutional V4.0 UI",
+          "Swift + Edge-TTS 9:16"
+        ]
+      },
+      {
+        "tag": "B2B FinTech CRM & Onboarding Ops",
+        "title": "Bryan Portal (BPortal) — Multi-Channel Enterprise Merchant Onboarding & SLA Platform",
+        "description": "Zero-build 31-module Vanilla JS + Google Apps Script platform orchestrating B2B payment partner onboarding across POS, Paylink, and PGW channels with MCC risk lookup and 2-way Calendar sync.",
+        "url": "https://bryanportal.io.vn/",
+        "kpis": [
+          "31 Modular JS Files",
+          "4 SOP Channels + SLA",
+          "2-Way Calendar Sync"
+        ],
+        "challenge": "Enterprise merchant onboarding spans legal vetting, MCC underwriting, terminal provisioning, and multi-department handoffs that easily stall when tracked in disconnected spreadsheets.",
+        "solution": "Built a modular 31-file frontend + Apps Script backend featuring an SLA clock-pause engine, Kanban deal pipeline, MCC compliance lookup, Vietnamese NLP Omnibar, and Google/Apple Calendar sync.",
+        "impact": "Centralizes B2B partner orchestration from lead qualification to Go-Live while keeping sensitive KYB/KYC files client-side compressed and isolated per owner workspace.",
+        "stack": [
+          "31 JS Modules",
+          "Google Apps Script",
+          "SLA & MCC Engine",
+          "PWA + 2-Way ICS"
+        ]
+      },
+      {
+        "tag": "Multi-Agent AI Orchestration",
+        "title": "BGroup AI Agent Office 3D — Real-Time Executive Command Center",
+        "description": "Interactive 3D Isometric Virtual Office (Three.js + WebSocket + Node.js) coordinating 44 specialized AI agents across Bnews, BPortal, Portfolio, and Legal/InfoSec with live Kanban and Approval Gates.",
+        "url": "https://bryanportfolio.io.vn/",
+        "kpis": [
+          "44 Specialized Agents",
+          "Live 3D WebSocket Sync",
+          "Chairman Approval Gate"
+        ],
+        "challenge": "Running multiple autonomous AI workflows across news publishing, CRM engineering, and compliance audits creates visibility gaps without unified governance and human-in-the-loop sign-off.",
+        "solution": "Designed a real-time Node.js + WebSocket event hub feeding a Three.js 3D office floorplan, automated Monday/Friday executive reviews, and a strict Approval Gate before production changes.",
+        "impact": "Provides instant operational observability across the BGroup ecosystem, cutting manual status-chasing and enforcing legal/security gates before release.",
+        "stack": [
+          "Three.js 3D",
+          "Node.js + WebSocket",
+          "Multi-Agent DAG",
+          "Approval Gate"
+        ]
+      },
+      {
         "tag": "Data Quality & Commercial Decision-Making",
         "title": "Controlling Sampling Bias in Commercial & Customer Analytics",
         "description": "A practical framework for spotting incomplete CRM logs, survivorship bias, and skewed customer samples before they lead to costly commercial decisions.",
@@ -882,6 +942,66 @@
       }
     ],
     "projects": [
+      {
+        "tag": "Phân tích Tài chính & AI Media Pipeline",
+        "title": "Bnews FinTech Intelligence — Hệ thống 40 Tin Xác minh/Ngày & Video TikTok Tự động",
+        "description": "Nền tảng nghiên cứu vĩ mô và thanh toán số vận hành độc lập, xuất bản 40 sự kiện xác minh mỗi sáng lúc 10:00 kèm Newsletter V4.0 và dây chuyền dựng Video TikTok Deep-Dive 9:16.",
+        "url": "https://bnews.bryanportfolio.io.vn/",
+        "kpis": [
+          "40 Tin Xác minh/Ngày",
+          "Kho Bằng chứng SHA-256",
+          "Video 9:16 Tự động"
+        ],
+        "challenge": "Theo dõi biến động vĩ mô, tỷ giá, lãi suất và chính sách thanh toán số từ hàng chục nguồn báo chí thủ công tốn nhiều giờ mỗi sáng và dễ thiếu đối chiếu nguồn gốc.",
+        "solution": "Xây dựng pipeline tự động lưu trữ bằng chứng SHA-256, cấu trúc phân tích 4–6 tầng chuyên sâu, xuất bản Newsletter HTML và dựng video 9:16 bằng Swift + Edge-TTS.",
+        "impact": "Duy trì nhịp xuất bản đều đặn tại bnews.bryanportfolio.io.vn với tỷ lệ tin mới 0–24h đạt chuẩn và cung cấp tín hiệu Payment Radar B2B đa kênh.",
+        "stack": [
+          "Python Pipeline",
+          "Kho Bằng chứng SHA-256",
+          "Giao diện V4.0",
+          "Swift + Edge-TTS 9:16"
+        ]
+      },
+      {
+        "tag": "B2B FinTech CRM & Điều phối Onboarding",
+        "title": "Bryan Portal (BPortal) — Nền tảng Điều phối Triển khai Chuỗi Đối tác B2B & SLA",
+        "description": "Nền tảng 31 module JS + Google Apps Script điều phối triển khai đối tác thanh toán B2B đa kênh (POS, Paylink, PGW) tích hợp tra cứu MCC, SLA Engine và đồng bộ lịch 2 chiều.",
+        "url": "https://bryanportal.io.vn/",
+        "kpis": [
+          "31 Module JS Chuẩn hóa",
+          "4 Kênh SOP + SLA",
+          "Đồng bộ Lịch 2 Chiều"
+        ],
+        "challenge": "Quy trình đưa một chuỗi doanh nghiệp lên hệ thống thanh toán đi qua nhiều phòng ban (Thẩm định, Pháp chế, Vận hành, Kỹ thuật) rất dễ trễ SLA nếu chỉ theo dõi trên bảng tính rời rạc.",
+        "solution": "Phát triển hệ thống 31 module JS kết hợp Apps Script gồm bộ đếm SLA đa kênh, Kanban Pipeline, tra cứu MCC, thanh lệnh tiếng Việt (Omnibar) và đồng bộ Google/Apple Calendar.",
+        "impact": "Chuẩn hóa toàn bộ vòng đời triển khai từ Lead đến Go-Live, đồng thời nén hồ sơ KYB/KYC 100% phía client và cô lập quyền truy cập theo từng nhân sự.",
+        "stack": [
+          "31 Module JS",
+          "Google Apps Script",
+          "SLA & MCC Engine",
+          "PWA + 2-Way ICS"
+        ]
+      },
+      {
+        "tag": "Điều phối Đa tác tử AI (AI Orchestration)",
+        "title": "BGroup AI Agent Office 3D — Trung tâm Điều hành Văn phòng AI Thời gian thực",
+        "description": "Văn phòng AI ảo 3D Isometric (Three.js + WebSocket + Node.js) điều phối 44 AI Agents xuyên suốt Bnews, BPortal, Portfolio và Pháp chế/ATTT kèm bảng Kanban và Cổng Phê duyệt.",
+        "url": "https://bryanportfolio.io.vn/",
+        "kpis": [
+          "44 AI Agents Chuyên trách",
+          "Đồng bộ WebSocket 3D",
+          "Cổng Phê duyệt Chủ tịch"
+        ],
+        "challenge": "Vận hành song song nhiều luồng AI cho xuất bản tin tức, phát triển phần mềm và kiểm định bảo mật dễ mất kiểm soát nếu thiếu cơ chế giám sát tập trung và chốt duyệt.",
+        "solution": "Xây dựng trung tâm sự kiện Node.js + WebSocket kết nối giao diện 3D Three.js, tự động hóa nhịp giao ban Thứ 2/Thứ 6 và bắt buộc qua cổng phê duyệt trước khi triển khai.",
+        "impact": "Giúp theo dõi trực quan trạng thái toàn hệ sinh thái BGroup theo thời gian thực và đảm bảo mọi đầu ra đều qua kiểm soát Pháp chế – ATTT.",
+        "stack": [
+          "Three.js 3D",
+          "Node.js + WebSocket",
+          "Multi-Agent DAG",
+          "Approval Gate"
+        ]
+      },
       {
         "tag": "Quản trị Chất lượng Dữ liệu & Ra Quyết định",
         "title": "Kiểm soát Sai lệch Lấy mẫu (Sampling Bias) trong Phân tích Thương mại",
