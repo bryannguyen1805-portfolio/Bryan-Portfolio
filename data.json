@@ -320,6 +320,82 @@
               "Apple Pay & Dynamic QR",
               "Shift Settlement"
             ]
+          },
+          {
+            "title": "High-Ticket Music Retail: Onboarding Swee Lee Vietnam",
+            "tag": "Specialty Retail & 0% Installment",
+            "description": "Onboarded Swee Lee Vietnam—deploying SmartPOS and 0% multi-bank credit card installment infrastructure for premium musical instruments and audio gear.",
+            "kpis": [
+              "Music Retail",
+              "0% Installment (34+ Banks)",
+              "Omnichannel POS"
+            ],
+            "challenge": "Premium guitars, synthesizers, and studio gear carry high average order values. Customers often hesitate at upfront lump-sum payments, while store staff need fast, accurate checkout for both walk-in musicians and online orders.",
+            "solution": "Consulted and deployed Payoo SmartPOS alongside 0% installment plans across 34+ partner banks, enabling flexible monthly payment conversion right at the showroom counter.",
+            "impact": "Removed upfront budget friction for high-ticket instrument buyers, improved showroom conversion rates, and standardized daily reconciliation across payment channels.",
+            "stack": [
+              "SmartPOS",
+              "0% Credit Installment",
+              "Visa / Mastercard / JCB",
+              "Centralized Reconciliation"
+            ]
+          },
+          {
+            "title": "Luxury & Specialty Retail: Payment Infrastructure for WatchVN",
+            "tag": "High-Ticket Retail Payments",
+            "description": "Partnered with WatchVN to deploy secure card acceptance, QR Global, and 0% multi-bank installment options for authentic timepiece shoppers.",
+            "kpis": [
+              "Timepiece Retail",
+              "0% Card Installment",
+              "High-Value Checkout"
+            ],
+            "challenge": "High-value timepiece transactions require reliable card terminals, instant approval stability, and flexible installment choices so customers can upgrade without friction.",
+            "solution": "Rolled out Payoo SmartPOS with contactless card acceptance, dynamic VietQR, and multi-bank 0% installment conversion tailored to luxury retail workflows.",
+            "impact": "Delivered smooth, trustworthy in-store checkouts for high-ticket orders while giving WatchVN unified settlement reporting.",
+            "stack": [
+              "SmartPOS",
+              "0% Installment",
+              "Contactless & Apple Pay",
+              "Dynamic VietQR"
+            ]
+          },
+          {
+            "title": "Multi-Concept F&B Payments: Onboarding Sora Dining Group",
+            "tag": "F&B & Hospitality Payments",
+            "description": "Equipped Sora Dining Group outlets with portable wireless SmartPOS and QR Global acceptance to accelerate tableside service and international diner checkouts.",
+            "kpis": [
+              "F&B Dining Group",
+              "QR Global & Cards",
+              "Tableside SmartPOS"
+            ],
+            "challenge": "During peak dining hours, F&B groups need fast tableside bill settlement for both local diners and international guests without queue bottlenecks at the cashier counter.",
+            "solution": "Deployed compact wireless SmartPOS devices supporting international cards, Apple Pay, and QR Global on a single unified terminal with automated shift closing.",
+            "impact": "Shortened table turnaround times during rush hours and simplified end-of-day reconciliation across dining outlets.",
+            "stack": [
+              "Wireless SmartPOS",
+              "QR Global",
+              "Visa / Master / JCB",
+              "Shift Settlement"
+            ]
+          },
+          {
+            "title": "B2B Solution Payments: Onboarding Cosora Solutions",
+            "tag": "B2B & Enterprise Solutions",
+            "description": "Consulted and onboarded Cosora Solutions onto Payoo B2B payment and reconciliation infrastructure to streamline partner collections.",
+            "kpis": [
+              "B2B Solutions",
+              "Unified Settlement",
+              "Enterprise Onboarding"
+            ],
+            "challenge": "B2B solution providers need transparent transaction tracking and standardized settlement workflows across corporate clients and service packages.",
+            "solution": "Guided Cosora through KYC/KYB onboarding and configured Payoo payment acceptance with automated transaction reporting.",
+            "impact": "Established a compliant, scalable payment foundation that reduces manual reconciliation effort for finance operations.",
+            "stack": [
+              "Payoo Payment Gateway",
+              "KYB/KYC Compliance",
+              "Automated Reporting",
+              "B2B Collections"
+            ]
           }
         ]
       },
@@ -854,6 +930,82 @@
               "Thẻ JCB / Visa / Master",
               "Apple Pay & QR Động",
               "Kết toán Ca F&B"
+            ]
+          },
+          {
+            "title": "Bán lẻ Nhạc cụ Cao cấp: Triển khai Thanh toán cho Swee Lee Việt Nam",
+            "tag": "Bán lẻ Đơn giá cao & Trả góp 0%",
+            "description": "Tư vấn và triển khai hạ tầng SmartPOS cùng giải pháp Trả góp 0% đa ngân hàng cho Swee Lee Việt Nam, tối ưu tỷ lệ chốt đơn các dòng nhạc cụ và thiết bị âm thanh giá trị cao.",
+            "kpis": [
+              "Bán lẻ Nhạc cụ",
+              "Trả góp 0% (34+ Ngân hàng)",
+              "POS Đa kênh"
+            ],
+            "challenge": "Các sản phẩm đàn guitar, synthesizer và thiết bị phòng thu có giá trị đơn hàng lớn, khiến khách hàng dễ đắn đo khi phải thanh toán một lần toàn bộ số tiền ngay tại showroom.",
+            "solution": "Triển khai thiết bị SmartPOS tích hợp trả góp 0% lãi suất liên kết hơn 34 ngân hàng, giúp khách hàng dễ dàng chuyển đổi trả góp linh hoạt ngay tại quầy thu ngân.",
+            "impact": "Gỡ bỏ rào cản chi trả ban đầu cho người chơi nhạc, nâng cao tỷ lệ chuyển đổi tại cửa hàng và chuẩn hóa báo cáo đối soát tập trung mỗi ngày.",
+            "stack": [
+              "SmartPOS",
+              "Trả góp 0% Thẻ Tín dụng",
+              "Visa / Mastercard / JCB",
+              "Đối soát Tập trung"
+            ]
+          },
+          {
+            "title": "Bán lẻ Đồng hồ Chính hãng: Hạ tầng Thanh toán cho WatchVN",
+            "tag": "Bán lẻ Đơn giá cao",
+            "description": "Đồng hành cùng WatchVN triển khai giải pháp chấp nhận thẻ quốc tế, QR và Trả góp 0% đa ngân hàng cho khách hàng mua sắm đồng hồ chính hãng.",
+            "kpis": [
+              "Đồng hồ Chính hãng",
+              "Trả góp 0% Đa ngân hàng",
+              "Đơn hàng Giá trị cao"
+            ],
+            "challenge": "Giao dịch đồng hồ chính hãng có giá trị lớn, đòi hỏi thiết bị thanh toán ổn định tuyệt đối, hỗ trợ đa dạng thẻ quốc tế và phương thức trả góp linh hoạt.",
+            "solution": "Cung cấp SmartPOS hỗ trợ chạm thẻ không tiếp xúc, Apple Pay, VietQR động và chuyển đổi trả góp 0% đa ngân hàng phù hợp quy trình bán lẻ cao cấp.",
+            "impact": "Mang lại trải nghiệm thanh toán nhanh gọn, tin cậy tại điểm bán và giúp WatchVN quản lý dòng tiền đối soát minh bạch trên một hệ thống.",
+            "stack": [
+              "SmartPOS",
+              "Trả góp 0%",
+              "Apple Pay & Contactless",
+              "VietQR Động"
+            ]
+          },
+          {
+            "title": "Chuỗi Nhà hàng F&B: Triển khai SmartPOS & QR Global cho Sora Dining Group",
+            "tag": "Hạ tầng Thanh toán F&B",
+            "description": "Triển khai hệ thống SmartPOS cầm tay không dây và QR Global cho Sora Dining Group, tăng tốc độ thanh toán tại bàn và phục vụ thực khách quốc tế.",
+            "kpis": [
+              "Chuỗi F&B",
+              "QR Global & Thẻ Quốc tế",
+              "SmartPOS Tại bàn"
+            ],
+            "challenge": "Vào khung giờ cao điểm, nhà hàng cần xử lý thanh toán tại bàn nhanh chóng cho cả khách nội địa lẫn khách quốc tế mà không gây ùn ứ tại quầy thu ngân.",
+            "solution": "Bố trí SmartPOS cầm tay gọn nhẹ tích hợp thẻ quốc tế, Apple Pay và QR Global trên cùng một máy, kèm tính năng kết toán ca tự động.",
+            "impact": "Rút ngắn thời gian xoay bàn giờ cao điểm và giảm tải thao tác đối soát cuối ngày cho bộ phận thu ngân.",
+            "stack": [
+              "SmartPOS Không dây",
+              "QR Global",
+              "Visa / Master / JCB",
+              "Kết toán Ca F&B"
+            ]
+          },
+          {
+            "title": "Giải pháp Doanh nghiệp B2B: Onboarding Công ty TNHH Giải pháp Cosora",
+            "tag": "Thanh toán B2B & Doanh nghiệp",
+            "description": "Tư vấn quy trình KYC/KYB và triển khai hạ tầng thanh toán, đối soát tập trung của Payoo cho Công ty TNHH Giải pháp Cosora.",
+            "kpis": [
+              "Giải pháp B2B",
+              "Đối soát Tập trung",
+              "Onboarding Chuẩn hóa"
+            ],
+            "challenge": "Đơn vị cung cấp giải pháp B2B cần theo dõi giao dịch minh bạch và chuẩn hóa quy trình thu hộ, đối soát cho các gói dịch vụ doanh nghiệp.",
+            "solution": "Đồng hành hoàn tất hồ sơ thẩm định KYB/KYC và cấu hình hệ thống nhận thanh toán Payoo kèm báo cáo giao dịch tự động.",
+            "impact": "Xây dựng nền tảng thanh toán ổn định, tuân thủ quy định và giảm đáng kể công sức đối soát thủ công cho bộ phận tài chính.",
+            "stack": [
+              "Cổng Thanh toán Payoo",
+              "Thẩm định KYB/KYC",
+              "Báo cáo Tự động",
+              "Thu hộ B2B"
             ]
           }
         ]
