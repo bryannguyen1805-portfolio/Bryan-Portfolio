@@ -487,7 +487,7 @@
         "tag": "FinTech Intelligence & AI Media Pipeline",
         "title": "Bnews FinTech Intelligence — Automated 40-Event Daily Research & TikTok Pipeline",
         "description": "Standalone macro & digital-payment intelligence platform delivering 40 evidence-verified events daily at 10:00 AM, paired with Institutional V4.0 newsletters and automated 9:16 TikTok Deep-Dive videos.",
-        "url": "https://bnews.bryanportfolio.io.vn/",
+        "url": "https://bnews.bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "40 Verified Events/Day",
           "SHA-256 Evidence Store",
@@ -507,7 +507,7 @@
         "tag": "B2B FinTech CRM & Onboarding Ops",
         "title": "Bryan Portal (BPortal) — Multi-Channel Enterprise Merchant Onboarding & SLA Platform",
         "description": "Zero-build 31-module Vanilla JS + Google Apps Script platform orchestrating B2B payment partner onboarding across POS, Paylink, and PGW channels with MCC risk lookup and 2-way Calendar sync.",
-        "url": "https://bryanportal.io.vn/",
+        "url": "https://bryanportal.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "31 Modular JS Files",
           "4 SOP Channels + SLA",
@@ -527,7 +527,7 @@
         "tag": "Multi-Agent AI Orchestration",
         "title": "BGroup AI Agent Office 3D — Real-Time Executive Command Center",
         "description": "Interactive 3D Isometric Virtual Office (Three.js + WebSocket + Node.js) coordinating 44 specialized AI agents across Bnews, BPortal, Portfolio, and Legal/InfoSec with live Kanban and Approval Gates.",
-        "url": "https://bryanportfolio.io.vn/",
+        "url": "https://bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "44 Specialized Agents",
           "Live 3D WebSocket Sync",
@@ -541,6 +541,26 @@
           "Node.js + WebSocket",
           "Multi-Agent DAG",
           "Approval Gate"
+        ]
+      },
+      {
+        "tag": "AI Creative & Presentation Labs",
+        "title": "BStudio & BNUS — Automated Executive Deck & Multi-Format Media Studio",
+        "description": "Internal AI creative architecture (BStudio & BNUS) combining tokenized HTML/Chart.js executive presentations, structured brief-to-deck workflows, and automated media rendering pipelines.",
+        "url": "https://bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bstudio_bnus",
+        "kpis": [
+          "Tokenized Design System",
+          "Brief-to-Deck Pipeline",
+          "Chart.js + 9:16 Video"
+        ],
+        "challenge": "Preparing executive presentations and multi-format visual assets manually across engagements slows down commercial response time and risks inconsistent visual standards.",
+        "solution": "Built a reusable design-token slide engine (HTML + Chart.js) and automated media studio (BNUS / BStudio) with strict NDA isolation separating internal client briefs from public showcase assets.",
+        "impact": "Accelerates executive storytelling and visual prototyping across BGroup initiatives while keeping 100% of confidential commercial data strictly off public repositories.",
+        "stack": [
+          "HTML + Chart.js",
+          "Design Tokens",
+          "BNUS / BStudio",
+          "Strict NDA Isolation"
         ]
       },
       {
@@ -1098,7 +1118,7 @@
         "tag": "Phân tích Tài chính & AI Media Pipeline",
         "title": "Bnews FinTech Intelligence — Hệ thống 40 Tin Xác minh/Ngày & Video TikTok Tự động",
         "description": "Nền tảng nghiên cứu vĩ mô và thanh toán số vận hành độc lập, xuất bản 40 sự kiện xác minh mỗi sáng lúc 10:00 kèm Newsletter V4.0 và dây chuyền dựng Video TikTok Deep-Dive 9:16.",
-        "url": "https://bnews.bryanportfolio.io.vn/",
+        "url": "https://bnews.bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "40 Tin Xác minh/Ngày",
           "Kho Bằng chứng SHA-256",
@@ -1118,7 +1138,7 @@
         "tag": "B2B FinTech CRM & Điều phối Onboarding",
         "title": "Bryan Portal (BPortal) — Nền tảng Điều phối Triển khai Chuỗi Đối tác B2B & SLA",
         "description": "Nền tảng 31 module JS + Google Apps Script điều phối triển khai đối tác thanh toán B2B đa kênh (POS, Paylink, PGW) tích hợp tra cứu MCC, SLA Engine và đồng bộ lịch 2 chiều.",
-        "url": "https://bryanportal.io.vn/",
+        "url": "https://bryanportal.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "31 Module JS Chuẩn hóa",
           "4 Kênh SOP + SLA",
@@ -1138,7 +1158,7 @@
         "tag": "Điều phối Đa tác tử AI (AI Orchestration)",
         "title": "BGroup AI Agent Office 3D — Trung tâm Điều hành Văn phòng AI Thời gian thực",
         "description": "Văn phòng AI ảo 3D Isometric (Three.js + WebSocket + Node.js) điều phối 44 AI Agents xuyên suốt Bnews, BPortal, Portfolio và Pháp chế/ATTT kèm bảng Kanban và Cổng Phê duyệt.",
-        "url": "https://bryanportfolio.io.vn/",
+        "url": "https://bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bgroup_ecosystem",
         "kpis": [
           "44 AI Agents Chuyên trách",
           "Đồng bộ WebSocket 3D",
@@ -1152,6 +1172,26 @@
           "Node.js + WebSocket",
           "Multi-Agent DAG",
           "Approval Gate"
+        ]
+      },
+      {
+        "tag": "AI Creative & Presentation Labs",
+        "title": "BStudio & BNUS — Hệ thống Sản xuất Slide Điều hành & Media Tự động",
+        "description": "Kiến trúc studio sáng tạo nội bộ (BStudio & BNUS) kết hợp hệ thống thiết kế token hóa HTML/Chart.js cho slide điều hành và pipeline dựng media đa định dạng.",
+        "url": "https://bryanportfolio.io.vn/?utm_source=portfolio&utm_medium=showcase&utm_campaign=bstudio_bnus",
+        "kpis": [
+          "Design System Token hóa",
+          "Quy trình Brief-to-Deck",
+          "Chart.js + Video 9:16"
+        ],
+        "challenge": "Việc dựng tài liệu trình bày điều hành và nội dung đa phương tiện thủ công dễ tốn thời gian và thiếu đồng nhất về nhận diện.",
+        "solution": "Xây dựng bộ dựng slide HTML/Chart.js theo token chuẩn và studio tự động hóa (BNUS / BStudio) với cơ chế cách ly NDA tuyệt đối, tách biệt hoàn toàn dữ liệu hậu trường khỏi mặt tiền Portfolio.",
+        "impact": "Rút ngắn thời gian chuẩn bị tài liệu trình bày và minh họa năng lực sáng tạo AI của BGroup mà vẫn bảo đảm 100% an toàn dữ liệu khách hàng.",
+        "stack": [
+          "HTML + Chart.js",
+          "Design Tokens",
+          "BNUS / BStudio",
+          "Cách ly NDA Tuyệt đối"
         ]
       },
       {
